@@ -1,0 +1,1 @@
+from mypackage.greetings import hello
